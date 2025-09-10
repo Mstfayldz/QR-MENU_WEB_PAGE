@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TAHİROĞULLARI QR Menü</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .modal {
+        transition: opacity 0.3s ease-in-out;
+      }
+      .modal-content {
+        transition: transform 0.3s ease-in-out;
+      }
+      .toggle-icon {
+        transition: transform 0.3s ease;
+      }
+      .rotate-180 {
+        transform: rotate(180deg);
+      }
+      /* Mobil için özel stiller */
+      @media (max-width: 768px) {
+        body {
+          background-attachment: local;
+        }
+      }
+    </style>
+  </head>
+  <body
+    class="text-gray-800"
+    style="
+      background-image: url('img/firin_logo.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    "
+  >
+    <div
+      class="container mx-auto p-4 md:p-8 max-w-4xl bg-white bg-opacity-80 backdrop-blur-sm rounded-3xl shadow-lg my-12"
+    >
+      <div
+        class="background-image-container relative bg-cover bg-center rounded-3xl shadow-lg mb-12 overflow-hidden"
+        style="height: 250px"
+      >
+        <div class="absolute inset-0 bg-black opacity-30"></div>
+        <div class="relative z-10 flex justify-center items-center h-full">
+          <img
+            src="img/firin_logo.jpg"
+            alt="Restoran Logosu"
+            class="w-36 h-36 rounded-full shadow-lg border-4 border-white"
+          />
+        </div>
+      </div>
+
+      <header class="text-center mb-10">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-2">
+          TAHİROĞULLARI
+        </h1>
+        <p class="mt-2 text-xl text-gray-600 font-medium">
+          <strong>Lezzetin adı ustanın imzası</strong>
+        </p>
+        <p class="mt-2 text-xl text-gray-600 font-medium">
+          🔥​ Ateş ile pişen Pideler
+        </p>
+        <p class="mt-2 text-xl text-gray-600 font-medium">
+          ​🍕 Taş fırında pişen pizzalar
+        </p>
+        <p class="mt-2 text-xl text-gray-600 font-medium">
+          🥩 Geleneksel lahmacun
+        </p>
+        <p class="mt-2 text-xl text-gray-600 font-medium">
+          🌿 Taptaze malzemeler usta eller
+        </p>
+        <br />
+      </header>
+      <div>
+        <hr />
+        <br />
+
+        <p>
+          <strong>Adres:</strong> Bahçelievler Yenibosna merkez güneşli yolu cad
+          no 22/b bahçelievler İstanbul
+        </p>
+        <p><strong>Telefon:</strong> 0532 345 6308</p>
+        <!-- Sosyal Medya İkonları -->
+        <secption class="mt-12 text-center">
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">Bizi Takip Edin</h2>
+          <div class="flex justify-center space-x-6 text-3xl">
+            <!-- WhatsApp İkonu -->
+            <a
+              href="https://wa.me/905323456308"
+              target="_blank"
+              class="text-orange-600 hover:text-orange-800 transition-colors"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <!-- Instagram İkonu -->
+            <a
+              href="https://www.instagram.com/tahirogullaripidelahmacunpizza?igsh=dzBzZzVhN2U0OXQy&utm_source=qr"
+              target="_blank"
+              class="text-orange-600 hover:text-orange-800 transition-colors"
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <!-- TikTok İkonu -->
+            <a
+              href="https://www.tiktok.com/@tahirogullaripide?_t=ZS-8zaKmzRRNIX&_r=1"
+              target="_blank"
+              class="text-orange-600 hover:text-orange-800 transition-colors"
+            >
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+            <!-- Facebook İkonu -->
+            <a
+              href="https://www.facebook.com/share/19tiQntUze/?mibextid=wwXIfr"
+              target="_blank"
+              class="text-orange-600 hover:text-orange-800 transition-colors"
+            >
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+          </div>
+        </secption>
+        <br \ />
+        <hr />
+        <br />
+      </div>
+
+      <main>
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="Kampanyalı_Menüler-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🎉 Kampanyalı Menüler
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="Kampanyalı_Menüler-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Menü 1"
+              data-description="10 adet lahmacun + 1 lt içecek"
+              data-price="1030 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Menü 1</h3>
+                <span class="text-lg font-bold text-orange-600">1030 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                <b> 10 adet lahmacun + 1 L içecek</b>
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Menü 2"
+              data-description=" 20 adet lahmacun + 2,5 lt içecek"
+              data-price="2000 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Menü 2</h3>
+                <span class="text-lg font-bold text-orange-600">2000 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                <b> 20 adet lahmacun + 2,5 L içecek</b>
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Menü 3"
+              data-description=" Kıymalı kaşarlı pide + içecek + tatlı"
+              data-price="440 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Menü 3</h3>
+                <span class="text-lg font-bold text-orange-600">440 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                <b> Kıymalı kaşarlı pide + içecek + tatlı</b>
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Menü 4"
+              data-description=" Kuşbaşı kaşarlı pide + içecek + tatlı"
+              data-price="450 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Menü 4</h3>
+                <span class="text-lg font-bold text-orange-600">450 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                <b> Kuşbaşı kaşarlı pide + içecek + tatlı</b>
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Menü 5"
+              data-description="Etli ekmek +içecek +tatlı"
+              data-price="470 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Menü 5</h3>
+                <span class="text-lg font-bold text-orange-600">470 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                <b> Etli ekmek + içecek + tatlı</b>
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Menü 6"
+              data-description="Tahiroğulları özel pide + içecek + künefe"
+              data-price="540 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Menü 6</h3>
+                <span class="text-lg font-bold text-orange-600">540 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                <b> Tahiroğulları özel pide + içecek + künefe</b>
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Menü 7"
+              data-description="Karışık pizza + içecek + tatlı"
+              data-price="555 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Menü 7</h3>
+                <span class="text-lg font-bold text-orange-600">555 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                <b> Karışık pizza + içecek + tatlı</b>
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Menü 8"
+              data-description="Vejetaryen pizza + içecek + tatlı"
+              data-price="515 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Menü 8</h3>
+                <span class="text-lg font-bold text-orange-600">515 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                <b> Vejetaryen pizza + içecek + tatlı</b>
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Menü 9"
+              data-description="Margarita pizza + proteinli fit pizza +1 lt içecek"
+              data-price="800 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Menü 9</h3>
+                <span class="text-lg font-bold text-orange-600">800 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                <b> Margarita pizza + proteinli fit pizza +1 L içecek</b>
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Menü 10"
+              data-description="Kaşarlı sucuklu pide+sebzeli pide +1lt içecek"
+              data-price="510 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Menü 10</h3>
+                <span class="text-lg font-bold text-orange-600">510 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                <b> Kaşarlı sucuklu pide + sebzeli pide + 1 L içecek</b>
+              </p>
+            </div>
+          </div>
+        </section>
+        <!--SİZİN MALZEMENİZ,BİZİM FIRINIMIZ-->
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="evcil-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🔥 Sizin Malzemeniz, Bizim Fırınımız
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="evcil-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Lahmacun Evcil"
+              data-description="Getirdiğiniz iç harç ile hazırlanan ve taş fırında pişirilen taptaze lahmacun."
+              data-price="15 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Lahmacun Evcil
+                </h3>
+                <span class="text-lg font-bold text-orange-600">15 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Pide Evcil"
+              data-description="Getirdiğiniz iç harç ile hazırlanan, taş fırında pişirilmiş çıtır pide."
+              data-price="30 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Pide Evcil</h3>
+                <span class="text-lg font-bold text-orange-600">30 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Tepsi Pişirme"
+              data-description="Getirdiğiniz iç harç ile hazırlanan ve taş fırında pişirilen tepsiler."
+              data-price="50 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Tepsi Pişirme
+                </h3>
+                <span class="text-lg font-bold text-orange-600">50 TL</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--pide-->
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="pide-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🫓 Pideler
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="pide-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Tahiroğulları Özel Pide"
+              data-description="Geleneksel tarifle hazırlanan, bol malzemeli ve taş fırın keyfi."
+              data-price="350 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Tahiroğulları Özel Pide 🌟
+                </h3>
+                <span class="text-lg font-bold text-orange-600">350 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                (kıyma,kavurma,kaşar,sucuk,pastırma).
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kıymalı Pide"
+              data-description="Lezzetli kıyma, taze domates ve biberle hazırlanan klasik pide."
+              data-price="240 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Kıymalı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">240 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(kıyma,domates,biber).</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kuşbaşılı Pide"
+              data-description="Özel marine edilmiş kuşbaşı etlerle taş fırında pişmiş nefis pide."
+              data-price="250 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Kuşbaşılı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">250 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Kuşbaşı et,domates,biber)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Karışık Pide"
+              data-description="Kıymalı, sucuklu ve kaşarlı; fırından yeni çıkmış karışık lezzet."
+              data-price="260 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Karışık Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">260 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Kıyma,sucuk,kaşar)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kaşarlı Pide"
+              data-description="Bol eriyen kaşar peyniri ve taze otlarla hazırlanan, yumuşacık kaşarlı pide."
+              data-price="220 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Kaşarlı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">220 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Bol kaşarlı lezzet.)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kavurmalı Kaşarlı Pide"
+              data-description="Lezzetli kavurma ve kaşarın mükemmel uyumu."
+              data-price="320 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Kavurmalı Kaşarlı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">320 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Kavurma + kaşar keyfi).</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Sucuklu Kaşarlı Pide"
+              data-description="Bol sucuk ve kaşarla hazırlanmış enfes pide keyfi."
+              data-price="230 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Sucuklu Kaşarlı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">230 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Erimiş kaşar, bol sucuk).</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Pastırmalı Kaşarlı Pide"
+              data-description="Taze pastırma ve kaşarın muhteşem birleşimi."
+              data-price="320 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Pastırmalı Kaşarlı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">320 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Bol pastırma, bol keyif).</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Sebzeli Pide"
+              data-description="Taze sebzeler ve kaşarla hazırlanan hafif ve doyurucu pide."
+              data-price="220 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Sebzeli Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">220 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Domates,biber,mantar,kaşar).</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Mantarlı Kaşarlı Pide"
+              data-description="Mantar ve kaşarın uyumuyla zenginleşen lezzet."
+              data-price="220 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Mantarlı Kaşarlı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">220 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Mantar + kaşar lezzeti).</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Patatesli Kaşarlı Pide"
+              data-description="Patatesin yumuşak tadı ve kaşarın eriyen lezzeti."
+              data-price="200 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Patatesli Kaşarlı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">200 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Patates + kaşar uyumu).</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Tavuklu Kaşarlı Pide"
+              data-description="Tavuk ve kaşarın enfes buluşması."
+              data-price="230 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Tavuklu Kaşarlı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">230 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Tavuğun en leziz hali).</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Etli Ekmek"
+              data-description="İnce hamur üzerine bol et ve taptaze malzemelerle hazırlanır."
+              data-price="280 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Etli Ekmek</h3>
+                <span class="text-lg font-bold text-orange-600">280 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Bol et, ince hamur).</p>
+            </div>
+          </div>
+        </section>
+        <!--Karadeniz Pide-->
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="karadeniz-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🌊 Karadeniz Pideleri
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="karadeniz-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Bafra Kıymalı Kapalı Pide"
+              data-description="Özel Bafra hamuruyla hazırlanan, lezzetli kıyma harçlı kapalı pide."
+              data-price="260 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Bafra Kıymalı Kapalı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">260 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Bol kıyma, ince hamur).</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Bafra Kaşarlı Kapalı Pide"
+              data-description="Bafra usulü kapalı pide, bol kaşar peyniriyle hazırlanan nefis lezzet."
+              data-price="230 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Bafra Kaşarlı Kapalı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">230 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Bol kaşar, çıtır hamur).</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Bafra Kavurmalı Kapalı Pide"
+              data-description="Bafra hamurunda kavurma ve baharatların uyumuyla hazırlanan doyurucu kapalı pide."
+              data-price="330 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Bafra Kavurmalı Kapalı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">330 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                (Lezzetli kavurma ile incecik hamurun birleşimi.)
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Yuvarlak pide üzerinde kavurma, kaşar peyniri ve yumurtanın enfes birleşimi."
+              data-description="Yuvarlak pide üzerinde kavurma, kaşar peynirli enfes yumurma."
+              data-price="340 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Yuvarlak Kavurmalı Kaşarlı ve Yumurtalı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">340 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Yuvarlak Kaşarlı ve Yumurtalı Pide "
+              data-description="Yuvarlak pide üzerinde kaşar peyniri ve yumurta ile hazırlanan Karadeniz lezzeti. "
+              data-price="260 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Yuvarlak Kaşarlı ve Yumurtalı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">260 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Yuvarlak Sucuklu Kaşarlı ve Yumurtalı Pide"
+              data-description="Yuvarlak pide üzerinde sucuk, kaşar peyniri ve yumurta ile zenginleştirilmiş Karadeniz usulü pide.."
+              data-price="280 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Yuvarlak Sucuklu Kaşarlı ve Yumurtalı Pide
+                </h3>
+                <span class="text-lg font-bold text-orange-600">280 TL</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--Kır pideleri-->
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="kirpide-yagli-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🫓 Kır Pideleri & Yağlı Ekmekler
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="kirpide-yagli-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Sade Yağlı"
+              data-description="Altın sarısı ve çıtır çıtır, sade yağlı ekmek keyfi."
+              data-price="25 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Sade Yağlı</h3>
+                <span class="text-lg font-bold text-orange-600">25 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Yağlı sevenlere özel.)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kaşarlı Yağlı"
+              data-description="Bol kaşar ve tereyağıyla hazırlanan lezzet şöleni."
+              data-price="35 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Kaşarlı Yağlı
+                </h3>
+                <span class="text-lg font-bold text-orange-600">35 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Kaşar ve Yağ uyumu.)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Ptatesli Yağlı"
+              data-description="Patates ve tereyağının mükemmel uyumu."
+              data-price="35 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Patatesli Yağlı
+                </h3>
+                <span class="text-lg font-bold text-orange-600">35 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Altın sarısı lezzet.)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kıymalı Kır Pidesi"
+              data-description="Bol kıymalı ve taptaze fırın keyfi."
+              data-price="50 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Kıymalı Kır Pidesi
+                </h3>
+                <span class="text-lg font-bold text-orange-600">50 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Bol kıymalı fırın keyfi.)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kaşarlı Kır Pidesi"
+              data-description="Eriyen kaşarla hazırlanan doyurucu pide."
+              data-price="40 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Kaşarlı Kır Pidesi
+                </h3>
+                <span class="text-lg font-bold text-orange-600">40 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Erimiş kaşar şöleni.)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Patatesli Kır Pidesi"
+              data-description="Sıcacık patatesin lezzet dolu tadı."
+              data-price="40 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Patatesli Kır Pidesi
+                </h3>
+                <span class="text-lg font-bold text-orange-600">40 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Sıcacık patates tadı.)</p>
+            </div>
+          </div>
+        </section>
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="lahmacun-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🌶️ Lahmacunlar
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="lahmacun-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Tahiroğulları Özel Lahmacun"
+              data-description="Ceviz ve özel harçla hazırlanmış, eşsiz lezzet."
+              data-price="120 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Tahiroğulları Özel Lahmacun 🌟
+                </h3>
+                <span class="text-lg font-bold text-orange-600">120 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                (Özel harcın ceviz ile buluşmuş hali.)
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Klasik Lahmacun"
+              data-description="Taş fırında çıtır çıtır pişmiş geleneksel lahmacun."
+              data-price="100 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Klasik Lahmacun
+                </h3>
+                <span class="text-lg font-bold text-orange-600">100 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Taş fırından nefis.)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Acılı Lahmacun"
+              data-description="Baharatıyla damaklarda iz bırakan acı lezzet."
+              data-price="100 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Acılı Lahmacun
+                </h3>
+                <span class="text-lg font-bold text-orange-600">100 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Acı severlerin favorisi.)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kaşarlı Lahmacun"
+              data-description="Kaşarın eriyen tadıyla klasik lahmacuna farklı dokunuş."
+              data-price="110 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Kaşarlı Lahmacun
+                </h3>
+                <span class="text-lg font-bold text-orange-600">110 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Kaşar tadında mutluluk.)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Sarımsaklı Lahmacun"
+              data-description="Sarımsak aromasıyla nefis ve aromatik lezzet."
+              data-price="100 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Sarımsaklı Lahmacun
+                </h3>
+                <span class="text-lg font-bold text-orange-600">100 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Sıcacık, sarımsaklı lezzet.)</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="pizza-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🍕 Pizzalar
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="pizza-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Tahiroğulları Spesiyal Pizza"
+              data-description="Özel sos, pastırma, kaşar, kavurma ve taze sebzelerle hazırlanmış pizza şöleni."
+              data-price="400 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Tahiroğulları Spesiyal Pizza 🌟
+                </h3>
+                <span class="text-lg font-bold text-orange-600">400 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                (Tahiroğulları özel sos, pastırma, kaşar, kavurma, sebzeli.)
+              </p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Margarita Pizza"
+              data-description="Mozzarella, taze fesleğen ve domatesle hazırlanan klasik İtalyan lezzeti."
+              data-price="350 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Margarita Pizza
+                </h3>
+                <span class="text-lg font-bold text-orange-600">350 TL</span>
+              </div>
+
+              <p class="text-sm text-gray-500">
+                (Tahiroğulları özel sos ve mozerellanın buluşması.)
+              </p>
+              <!-- <img
+                src="img/Margaritta.jpg"
+                onerror="this.src='https://placehold.co/80x80/28a745/FFFFFF?text=Margarita'"
+                alt="Margarita Pizza Resmi"
+                class="w-16 h-16 rounded-full object-cover"
+              /> -->
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Karışık Pizza"
+              data-description="Sucuk, sosis, mantar, mısır, biber ve zeytinle dolu doyurucu pizza."
+              data-price="370 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Karışık Pizza
+                </h3>
+                <span class="text-lg font-bold text-orange-600">370 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                (Tahiroğlları özel sos, sucuk, mantar, mısır, biber, zeytin,
+                domates.)
+              </p>
+              <!-- <img
+                src="img/Karisik.jpg"
+                onerror="this.src='https://placehold.co/80x80/28a745/FFFFFF?text=Margarita'"
+                alt="Margarita Pizza Resmi"
+                class="w-16 h-16 rounded-full object-cover"
+              /> -->
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Vejetaryen Pizza"
+              data-description="Mantar, mısır, biber, domates, zeytin, mozzarella ve özel sos ile hafif ve lezzetli."
+              data-price="330 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Vejetaryen Pizza
+                </h3>
+                <span class="text-lg font-bold text-orange-600">330 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                (Mantar, mısır, biber, domates, zeytin, mozeralla ve
+                Tahiroğulları özel sos .)
+              </p>
+              <!-- <img
+                src="img/vejeteryanpizza.jpg"
+                onerror="this.src='https://placehold.co/80x80/28a745/FFFFFF?text=Margarita'"
+                alt="Margarita Pizza Resmi"
+                class="w-16 h-16 rounded-full object-cover"
+              /> -->
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Proteinli Fit Pizza"
+              data-description="Ton balığı, mozzarella ve özel sosla hazırlanan sağlıklı pizza."
+              data-price="390 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Proteinli Fit Pizza
+                </h3>
+                <span class="text-lg font-bold text-orange-600">390 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">
+                (Ton balığı, mozarella ve Tahiroğulları özel sos .)
+              </p>
+              <!-- <img
+                src="img/proteinli.jpg"
+                onerror="this.src='https://placehold.co/80x80/28a745/FFFFFF?text=Margarita'"
+                alt="Margarita Pizza Resmi"
+                class="w-16 h-16 rounded-full object-cover"
+              /> -->
+            </div>
+          </div>
+        </section>
+        <!--GÖZLEME-->
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="gozleme-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🫓 Gözlemeler
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="gozleme-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kaşarlı Gözleme"
+              data-description="Taze açılmış hamurun içinde bol kaşar peyniriyle hazırlanan sıcak ve doyurucu gözleme."
+              data-price="150 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Kaşarlı Gözleme
+                </h3>
+                <span class="text-lg font-bold text-orange-600">150 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Patatesli Gözleme"
+              data-description="Yumuşacık hamurun içinde baharatlarla harmanlanmış patates dolgulu geleneksel gözleme."
+              data-price="150 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Patatesli Gözleme
+                </h3>
+                <span class="text-lg font-bold text-orange-600">150 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kıymalı Gözleme"
+              data-description="İnce açılmış hamurun içine lezzetli kıyma harcı eklenerek pişirilmiş nefis gözleme."
+              data-price="160 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Kıymalı Gözleme
+                </h3>
+                <span class="text-lg font-bold text-orange-600">160 TL</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="corba-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🍲 Çorbalar
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="corba-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Ezogelin Çorba"
+              data-description="Baharatlı ve taneli mercimek ile hazırlanan klasik çorba."
+              data-price="90 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Ezogelin Çorbası
+                </h3>
+                <span class="text-lg font-bold text-orange-600">90 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Mercimek Çorba"
+              data-description="Klasik, besleyici ve sıcak mercimek çorbası."
+              data-price="90 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Mercimek Çorbası
+                </h3>
+                <span class="text-lg font-bold text-orange-600">90 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Domates Çorba"
+              data-description="Taze domatesle hazırlanmış hafif ve aromatik çorba."
+              data-price="90 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Domates Çorbası
+                </h3>
+                <span class="text-lg font-bold text-orange-600">90 TL</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="salata-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🥗 Salatalar
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="salata-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name=" Çoban Salatası"
+              data-description="Domates, salatalık, biber ve taze soğanla hazırlanan klasik salata."
+              data-price="110 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Çoban Salatası
+                </h3>
+                <span class="text-lg font-bold text-orange-600">110 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name=" Mevsim Yeşillikleri Salatası"
+              data-description="Mevsime özel taze yeşilliklerle hazırlanan sağlıklı salata."
+              data-price="120 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Mevsim Yeşillikleri Salatası
+                </h3>
+                <span class="text-lg font-bold text-orange-600">120 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Gavurdağı Salatası"
+              data-description="Ceviz, sumak ve taze otlarla hazırlanan eşsiz lezzet."
+              data-price="140 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">
+                  Gavurdağı Salatası
+                </h3>
+                <span class="text-lg font-bold text-orange-600">140 TL</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="tatli-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🍰 Tatlılar
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="tatli-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Profiterol"
+              data-description="Kremalı ve çikolatalı küçük tatlı topları."
+              data-price="120 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Profiterol</h3>
+                <span class="text-lg font-bold text-orange-600">120 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Sütlaç"
+              data-description="Geleneksel, fırında pişmiş sütlaç."
+              data-price="110 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Sütlaç</h3>
+                <span class="text-lg font-bold text-orange-600">110 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Spangle"
+              data-description="Çikolata kaplı tatlı şöleni."
+              data-price="100 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Spangle</h3>
+                <span class="text-lg font-bold text-orange-600">100 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Künefe"
+              data-description="Tel kadayıf ve peynirin eşsiz buluşması."
+              data-price="150 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Künefe</h3>
+                <span class="text-lg font-bold text-orange-600">150 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Katmer"
+              data-description="İçi cevizli ve çıtır çıtır baklava hamuru."
+              data-price="150 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Katmer</h3>
+                <span class="text-lg font-bold text-orange-600">150 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Trileçe"
+              data-description="Üç sütlü hafif ve kremalı tatlı."
+              data-price="120 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Trileçe</h3>
+                <span class="text-lg font-bold text-orange-600">120 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Magnolya"
+              data-description="Kremalı ve meyveli hafif tatlı keyfi."
+              data-price="130 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Magnolya</h3>
+                <span class="text-lg font-bold text-orange-600">130 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kazandibi"
+              data-description="Karamelize tabanıyla klasik Türk tatlısı."
+              data-price="110 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Kazandibi</h3>
+                <span class="text-lg font-bold text-orange-600">110 TL</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="menu-category mb-12">
+          <button
+            class="w-full flex justify-between items-center text-left py-2 focus:outline-none"
+            data-target="icecek-content"
+          >
+            <h2
+              class="text-4xl font-bold text-gray-900 border-b-4 pb-2 border-orange-400"
+            >
+              🍹 İçecekler
+            </h2>
+            <svg
+              class="toggle-icon h-6 w-6 text-gray-600 ml-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+          <div
+            id="icecek-content"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4 hidden"
+          >
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Ayran"
+              data-description="Taptaze ve serinletici ayran."
+              data-price="30 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Ayran</h3>
+                <span class="text-lg font-bold text-orange-600">30 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Küçük)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Ayran"
+              data-description="Bol miktarda, taptaze ve serinletici ayran."
+              data-price="40 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Ayran</h3>
+                <span class="text-lg font-bold text-orange-600">40 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(Büyük)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Ayran"
+              data-description="Taptaze ve serinletici ayran."
+              data-price="80 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Ayran</h3>
+                <span class="text-lg font-bold text-orange-600">80 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(1 L)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kola"
+              data-description="Soğuk ve ferahlatıcı kola."
+              data-price="70 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Kola</h3>
+                <span class="text-lg font-bold text-orange-600">70 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(330ml)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Fanta"
+              data-description="Soğuk ve ferahlatıcı Fanta."
+              data-price="70 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Fanta</h3>
+                <span class="text-lg font-bold text-orange-600">70 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(330ml)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Soda"
+              data-description="Soğuk ve ferahlatıcı Soda."
+              data-price="70 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Soda</h3>
+                <span class="text-lg font-bold text-orange-600">20 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Gazoz"
+              data-description="Soğuk ve ferahlatıcı Gazoz."
+              data-price="70 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Gazoz</h3>
+                <span class="text-lg font-bold text-orange-600">70 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(330ml)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Ice Tea"
+              data-description="Soğuk ve ferahlatıcı Ice Tea."
+              data-price="70 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Ice Tea</h3>
+                <span class="text-lg font-bold text-orange-600">70 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(330ml)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Meyve Suyu"
+              data-description="Soğuk ve ferahlatıcı Meyve Suyu."
+              data-price="70 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Meyve Suyu</h3>
+                <span class="text-lg font-bold text-orange-600">70 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(330ml)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Şalgam"
+              data-description="Soğuk ve lezzetli Şalgam."
+              data-price="70 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Şalgam</h3>
+                <span class="text-lg font-bold text-orange-600">70 TL</span>
+              </div>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Su"
+              data-description="Doğal kaynak suyu."
+              data-price="20 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Su</h3>
+                <span class="text-lg font-bold text-orange-600">20 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(500ml)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kola"
+              data-description="Kola (1 L)"
+              data-price="80 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Kola</h3>
+                <span class="text-lg font-bold text-orange-600">80 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(1 L)</p>
+            </div>
+            <div
+              class="menu-item-card bg-white p-6 rounded-3xl shadow-md cursor-pointer"
+              data-name="Kola"
+              data-description="Kola (2.5 L)"
+              data-price="120 TL"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-gray-800">Kola</h3>
+                <span class="text-lg font-bold text-orange-600">120 TL</span>
+              </div>
+              <p class="text-sm text-gray-500">(2.5 L)</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div
+      id="itemModal"
+      class="modal fixed inset-0 flex items-center justify-center p-4 z-50 hidden"
+    >
+      <div
+        class="modal-content bg-white p-8 rounded-3xl shadow-2xl max-w-md w-full relative"
+      >
+        <button
+          id="closeModal"
+          class="absolute top-4 right-4 text-gray-500 hover:text-gray-800 focus:outline-none"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+        <h3 id="modalName" class="text-3xl font-bold text-gray-900 mb-2"></h3>
+        <span
+          id="modalPrice"
+          class="text-xl font-bold text-orange-600 block mb-4"
+        ></span>
+        <p
+          id="modalDescription"
+          class="text-gray-700 text-base leading-relaxed"
+        ></p>
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const menuItems = document.querySelectorAll(".menu-item-card");
+        const modal = document.getElementById("itemModal");
+        const closeModalButton = document.getElementById("closeModal");
+        const modalName = document.getElementById("modalName");
+        const modalDescription = document.getElementById("modalDescription");
+        const modalPrice = document.getElementById("modalPrice");
+
+        // Kategori başlıklarını buluyoruz
+        const categoryButtons = document.querySelectorAll(
+          "button[data-target]"
+        );
+
+        // Her kategori başlığına tıklama dinleyicisi ekliyoruz
+        categoryButtons.forEach((button) => {
+          button.addEventListener("click", () => {
+            // Hangi içeriği hedeflediğimizi buluyoruz
+            const targetId = button.getAttribute("data-target");
+            const targetContent = document.getElementById(targetId);
+            const icon = button.querySelector(".toggle-icon");
+
+            // İçeriği gizle/göster
+            targetContent.classList.toggle("hidden");
+
+            // Ok simgesini döndür
+            icon.classList.toggle("rotate-180");
+          });
+        });
+
+        menuItems.forEach((item) => {
+          item.addEventListener("click", () => {
+            const name = item.getAttribute("data-name");
+            const price = item.getAttribute("data-price");
+            const description = item.getAttribute("data-description");
+
+            modalName.textContent = name;
+            modalDescription.textContent = description;
+            modalPrice.textContent = price;
+
+            modal.classList.remove("hidden");
+          });
+        });
+
+        closeModalButton.addEventListener("click", () => {
+          modal.classList.add("hidden");
+        });
+
+        modal.addEventListener("click", (e) => {
+          if (e.target.id === "itemModal") {
+            modal.classList.add("hidden");
+          }
+        });
+
+        // ESC tuşu ile modalı kapatma
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && !modal.classList.contains("hidden")) {
+            modal.classList.add("hidden");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
